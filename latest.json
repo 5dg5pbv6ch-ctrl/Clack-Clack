@@ -1,22 +1,22 @@
 {
   "version": "0.2.35",
   "published": "2026-11-29",
-  "notes": "新增开机自启、工作/视频模式、桌宠右键菜单；升级不再询问卸载",
+  "notes": "新增开机自启、工作/视频模式、桌宠右键菜单；桌宠大小可调到 40%；修复 macOS 12 画面静止",
   "assets": {
     "macos-arm64": {
       "file": "Clack-Clack-0.2.35-macOS-arm64.dmg",
-      "sha256": "584ba7bd54ad79c89f7b3b4cdd87dbe2da8bfbb7073531e55f85a088f9c65409",
-      "size": 3344866
+      "sha256": "d6cf3361ce0df9e9e261de589c2bb052dff802e163e12ae4d076291b578ad36a",
+      "size": 3345174
     },
     "macos-intel": {
       "file": "Clack-Clack-0.2.35-macOS-intel.dmg",
-      "sha256": "eb07bdf462d9d926b629c56e1b43f940ff9ffe1d5aa584496bf26d51bf6500ff",
-      "size": 3633719
+      "sha256": "262cedd12b7fc7cb1b790cd26a4b35f90e13cda8880f126bda7c68ed07061f98",
+      "size": 3634082
     },
     "windows-x64": {
       "file": "Clack-Clack-0.2.35-Windows-x64-setup.exe",
-      "sha256": "e5f4aad700ead4ba9a3c6362d7d6a0633603d8d627193e069feba41bb5035077",
-      "size": 2586966
+      "sha256": "c7c6f211ec7470bbcd77a77334e9fc9721a1ad35052a9a9128d26aae45b4008f",
+      "size": 2586804
     }
   }
 }
